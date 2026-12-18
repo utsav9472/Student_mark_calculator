@@ -1,5 +1,4 @@
 # Student_mark_calculator
-# Student Marks Calculator
 
 A simple and interactive **Student Marks Calculator** built using HTML, CSS, and JavaScript. This project allows users to enter student details and marks in three subjects and automatically calculates total marks, percentage, and pass/fail results.
 

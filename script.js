@@ -12,18 +12,18 @@ let Studentinfo = [];
 
 engmark.addEventListener("input", () => {
     let value = engmark.value;
-    if (value < 0 && value > 100) {
+    if (value < 0 || value > 100) {
         btn.disable = true
     }
     mathmark.addEventListener("input", () => {
         let value2 = mathmark.value;
-        if (value2 < 0 && value2 > 100) {
+        if (value2 < 0 || value2 > 100) {
             btn.disable = true
         }
     })
     scimark.addEventListener("input", () => {
         let value3 = scimark.value;
-        if (value3 < 0 && value3 > 100) {
+        if (value3 < 0 || value3 > 100) {
             btn.disable = true
         }
     })
@@ -56,7 +56,7 @@ form.addEventListener("submit", (e) => {
                      Student Result : FAIL<br><br>`
         }
         else if (105 < Student.Total && Student.Total <= 300) {
-            output.innerHTML += `<h3>>Student Name : ${Student.Name}</h3>
+            output.innerHTML += `<h3>Student Name : ${Student.Name}</h3>
                      <p>Student Total Marks :${Student.Total}</p>
                     <p> Student Percentage : ${(Student.Percentage)}</p>
                      <p>Student Result : PASS</p><br><br>`

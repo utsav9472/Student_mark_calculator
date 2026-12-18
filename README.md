@@ -73,4 +73,4 @@ The main objective of this project is to improve practical JavaScript skills by 
 
 ---
 
-**Developed as part of my JavaScript learning journey.** 🚀
+**Developed as part of my JavaScript learning journey.**
